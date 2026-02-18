@@ -1,7 +1,8 @@
 [package]
-name = "shape_classifier"
+name = "neural_network"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
 image = "0.24" # Standard high-performance image processing library
+plotters = "0.3" # Plotting library for Rust
